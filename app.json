@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "OutreachIQ",
+    "slug": "outreachiq",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "outreachiq",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#020817"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.outreachiq.app"
+    },
+    "android": {
+      "package": "com.outreachiq.app"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": ["expo-router"],
+    "experiments": { "typedRoutes": true }
+  }
+}
